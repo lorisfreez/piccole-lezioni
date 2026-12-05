@@ -1182,5 +1182,13 @@
   "titolo": "Copilot e la mail nascosta: come usare l'IA con la posta in sicurezza",
   "link": "https://lorisfreez.github.io/piccole-lezioni/guide/2026-12-05-4-posta.html",
   "pdf": "https://cdn.jsdelivr.net/gh/lorisfreez/piccole-lezioni@d4b4c57d22d8/2026-12-05-4-posta.pdf"
+ },
+ {
+  "data": "2026-12-05",
+  "ora": "17:30",
+  "parola": "SCOPO",
+  "titolo": "Usare Claude con uno scopo: cosa dice lo studio di Anthropic",
+  "link": "https://lorisfreez.github.io/piccole-lezioni/guide/2026-12-05-5-scopo.html",
+  "pdf": "https://cdn.jsdelivr.net/gh/lorisfreez/piccole-lezioni@13c60ddbf0dd/2026-12-05-5-scopo.pdf"
  }
 ]
