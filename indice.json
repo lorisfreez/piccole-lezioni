@@ -1518,5 +1518,13 @@
   "titolo": "Gemini Notebook con Gemini 4: risposte dai tuoi documenti, con meno errori",
   "link": "https://lorisfreez.github.io/piccole-lezioni/guide/2026-12-12-3-notebook.html",
   "pdf": "https://cdn.jsdelivr.net/gh/lorisfreez/piccole-lezioni@bb33c0fcc123/2026-12-12-3-notebook.pdf"
+ },
+ {
+  "data": "2026-12-12",
+  "ora": "20:30",
+  "parola": "ASTRA",
+  "titolo": "GPT-6.3 Astra: fai analizzare a ChatGPT i video del tuo negozio",
+  "link": "https://lorisfreez.github.io/piccole-lezioni/guide/2026-12-12-6-astra.html",
+  "pdf": "https://cdn.jsdelivr.net/gh/lorisfreez/piccole-lezioni@4e0a95a30c92/2026-12-12-6-astra.pdf"
  }
 ]
