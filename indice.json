@@ -1502,5 +1502,13 @@
   "titolo": "Claude Duet non c'è in Italia: il riepilogo del mattino fatto con Claude",
   "link": "https://lorisfreez.github.io/piccole-lezioni/guide/2026-12-12-1-duet.html",
   "pdf": "https://cdn.jsdelivr.net/gh/lorisfreez/piccole-lezioni@dbeff94053c8/2026-12-12-1-duet.pdf"
+ },
+ {
+  "data": "2026-12-12",
+  "ora": "10:30",
+  "parola": "ADOBE",
+  "titolo": "Adobe dentro Claude: ritocca le foto dei prodotti dalla chat",
+  "link": "https://lorisfreez.github.io/piccole-lezioni/guide/2026-12-12-2-adobe.html",
+  "pdf": "https://cdn.jsdelivr.net/gh/lorisfreez/piccole-lezioni@5d31a0134716/2026-12-12-2-adobe.pdf"
  }
 ]
